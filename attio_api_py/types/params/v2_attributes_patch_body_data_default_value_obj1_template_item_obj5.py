@@ -1,0 +1,31 @@
+import pydantic
+import typing
+import typing_extensions
+
+
+class V2AttributesPatchBodyDataDefaultValueObj1TemplateItemObj5(
+    typing_extensions.TypedDict
+):
+    """
+    V2AttributesPatchBodyDataDefaultValueObj1TemplateItemObj5
+    """
+
+    domain: typing_extensions.NotRequired[str]
+    """
+    The full domain of the website.
+    """
+
+
+class _SerializerV2AttributesPatchBodyDataDefaultValueObj1TemplateItemObj5(
+    pydantic.BaseModel
+):
+    """
+    Serializer for V2AttributesPatchBodyDataDefaultValueObj1TemplateItemObj5 handling case conversions
+    and file omissions as dictated by the API
+    """
+
+    model_config = pydantic.ConfigDict(
+        populate_by_name=True,
+    )
+
+    domain: typing.Optional[str] = pydantic.Field(alias="domain", default=None)
